@@ -3,57 +3,64 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Kimit0-12/slu-pocket-releases/releases/tag/v2.3.0-student"><img src="https://img.shields.io/badge/ÚLTIMA_VERSIÓN-v2.3.0_Student-f47c20?style=for-the-badge&logo=windows&logoColor=white" alt="Última versión v2.3.0 Student"></a>
+  <strong>Todo el campus, en una aplicación local para Windows.</strong><br>
+  Perfil Student · funcionamiento offline · sin descargas administrativas.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Windows-x64-174f70?style=flat-square&logo=windows&logoColor=white" alt="Windows x64">
-  <img src="https://img.shields.io/badge/Modo-offline-31d5c5?style=flat-square" alt="Modo offline">
-  <img src="https://img.shields.io/badge/Perfil-Student-f47c20?style=flat-square" alt="Perfil Student">
+  <a href="https://github.com/Kimit0-12/slu-pocket-releases/releases/download/v2.3.0-student/SLU-Pocket-2.3-Student-Setup.exe"><img src="https://img.shields.io/badge/DESCARGAR-INSTALADOR-f78a1d?style=for-the-badge&logo=windows&logoColor=white" alt="Descargar instalador"></a>
+  <a href="https://github.com/Kimit0-12/slu-pocket-releases/releases/download/v2.3.0-student/SLU-Pocket-2.3-Student-Portable.exe"><img src="https://img.shields.io/badge/DESCARGAR-PORTABLE-174f70?style=for-the-badge&logo=windows&logoColor=white" alt="Descargar portable"></a>
 </p>
 
-Distribución oficial para Windows de **SLU Pocket Student**. Una experiencia local y sin dependencias externas para consultar herramientas del campus desde un único sitio.
+<p align="center">
+  <a href="https://github.com/Kimit0-12/slu-pocket-releases/releases/tag/v2.3.0-student"><img src="https://img.shields.io/badge/VERSIÓN-v2.3.0_Student-3158b7?style=flat-square" alt="Versión 2.3.0 Student"></a>
+  <img src="https://img.shields.io/badge/Windows-x64-174f70?style=flat-square&logo=windows&logoColor=white" alt="Windows x64">
+  <img src="https://img.shields.io/badge/Modo-offline-789844?style=flat-square" alt="Modo offline">
+</p>
 
-## Descargar
+<br>
 
-| Opción | Recomendada para | Enlace |
+## Elige tu descarga
+
+| Paquete | Cuándo elegirlo | Descarga |
 | --- | --- | --- |
-| **Instalador** | La mayoría de usuarios | [Descargar Setup](https://github.com/Kimit0-12/slu-pocket-releases/releases/download/v2.3.0-student/SLU-Pocket-2.3-Student-Setup.exe) |
-| **Portable** | Usar la app sin instalar | [Descargar Portable](https://github.com/Kimit0-12/slu-pocket-releases/releases/download/v2.3.0-student/SLU-Pocket-2.3-Student-Portable.exe) |
-| **Checksums** | Verificar la integridad | [Descargar SHA256SUMS.txt](https://github.com/Kimit0-12/slu-pocket-releases/releases/download/v2.3.0-student/SHA256SUMS.txt) |
+| **Setup** | Instalación normal y acceso desde Windows | [SLU Pocket Student Setup](https://github.com/Kimit0-12/slu-pocket-releases/releases/download/v2.3.0-student/SLU-Pocket-2.3-Student-Setup.exe) |
+| **Portable** | Ejecutar directamente sin instalar | [SLU Pocket Student Portable](https://github.com/Kimit0-12/slu-pocket-releases/releases/download/v2.3.0-student/SLU-Pocket-2.3-Student-Portable.exe) |
+| **SHA256SUMS** | Comprobar que los archivos están intactos | [Checksums oficiales](https://github.com/Kimit0-12/slu-pocket-releases/releases/download/v2.3.0-student/SHA256SUMS.txt) |
 
-También puedes consultar las [notas completas de la versión](https://github.com/Kimit0-12/slu-pocket-releases/releases/tag/v2.3.0-student).
+Consulta también las [notas completas de la versión](https://github.com/Kimit0-12/slu-pocket-releases/releases/tag/v2.3.0-student).
 
-## Qué incluye Student
+## Dentro de Student
 
-- Mapas, edificios y departamentos públicos
-- Calendario y datos locales
-- Canutín y minijuegos
-- Funcionamiento completamente offline
-- Paquete autónomo para Windows x64
+| 🗺️ Campus | 📅 Vida diaria | 🎮 Un poco de Canutín |
+| --- | --- | --- |
+| Mapas, edificios y departamentos públicos. | Calendario, información y datos locales. | Canutín, minijuegos y pequeños descansos. |
+| **💻 Windows x64** | **📴 Offline** | **🎓 Perfil Student** |
+| Instalador y versión portable. | Funciona sin depender de servicios externos. | La instalación pública comienza siempre en Student. |
 
-## Acceso Staff
+## Cómo funciona el acceso Staff
 
 El instalador público **no concede acceso Staff** ni descarga herramientas administrativas.
 
-1. El dispositivo autorizado genera un código de solicitud.
-2. El usuario envía ese código directamente al administrador de SLU Pocket.
-3. El administrador devuelve una invitación firmada y vinculada a ese equipo.
-4. La aplicación valida la invitación localmente antes de habilitar el acceso.
+```mermaid
+flowchart LR
+    A["Código de solicitud del dispositivo"] --> B["Revisión del administrador"]
+    B --> C["Invitación firmada"]
+    C --> D["Validación local"]
+    D --> E["Acceso Staff en ese equipo"]
+```
 
 ## Límite de seguridad
 
-| Público | Se mantiene privado |
+| Se distribuye públicamente | Permanece privado |
 | --- | --- |
-| Aplicación Student, instalador, portable y checksums | Herramienta de creación de invitaciones |
-| Clave pública necesaria para verificar invitaciones | Clave privada de firma |
+| Aplicación Student, Setup, Portable y checksums | Herramienta de creación de invitaciones |
+| Clave pública para validar invitaciones | Clave privada de firma |
 | Paquete Staff cifrado e inutilizable sin autorización | Flujo administrativo y material de emisión |
 
-El instalador no descarga claves, herramientas administrativas ni datos adicionales. Cada invitación se valida mediante criptografía de clave pública y queda vinculada al dispositivo solicitado.
+El instalador no obtiene claves, herramientas administrativas ni datos adicionales. Cada invitación está firmada, vinculada al dispositivo solicitado y validada localmente.
 
 ## Verificar una descarga
-
-En PowerShell:
 
 ```powershell
 Get-FileHash .\SLU-Pocket-2.3-Student-Setup.exe -Algorithm SHA256
@@ -61,4 +68,5 @@ Get-FileHash .\SLU-Pocket-2.3-Student-Setup.exe -Algorithm SHA256
 
 Compara el resultado con `SHA256SUMS.txt`.
 
-> **Aviso de Windows:** la aplicación todavía no dispone de firma comercial de Microsoft. SmartScreen puede mostrar una advertencia al abrirla por primera vez.
+> [!NOTE]
+> La aplicación todavía no dispone de firma comercial de Microsoft. SmartScreen puede mostrar una advertencia al abrirla por primera vez.
